@@ -1,0 +1,32 @@
+SITE PROCUROUACHOU — VERSÃO PREMIUM 2026 COMPLETA
+
+Como visualizar:
+1. Extraia o arquivo ZIP.
+2. Abra o arquivo index.html com Google Chrome, Edge ou Firefox.
+
+Como publicar:
+1. Acesse o painel da hospedagem do domínio procurouachouapp.com.br.
+2. Abra a pasta pública do site, normalmente public_html ou www.
+3. Envie index.html, style.css, script.js e a pasta assets.
+4. Mantenha exatamente os mesmos nomes e a mesma organização das pastas.
+
+Arquivos:
+- index.html: conteúdo e estrutura do site.
+- style.css: cores, tamanhos, responsividade e animações.
+- script.js: menu para celular e efeitos de entrada.
+- assets/: logomarca e ícones do ProcurouAchou.
+- assets/screens/: sete telas reais do aplicativo.
+
+Melhorias desta versão:
+- Visual premium com fundo escuro e iluminação nas cores da marca.
+- Símbolo oficial ProcurouAchou sem o nome, conforme identidade atualizada.
+- Telas reais do aplicativo em celulares premium.
+- Avaliação de Bruno corrigida para “ÓTIMO PROFISSIONAL, RECOMENDO!”.
+- Cards modernos com vidro, sombras e interações suaves.
+- Menu e layout totalmente responsivos.
+- Animações de entrada e movimentos adaptados para acessibilidade.
+
+Contato configurado no site:
+contato@procurouachouapp.com.br
+
+Antes do lançamento, substitua os links “Em breve” pelos endereços oficiais do aplicativo na Google Play e App Store.
