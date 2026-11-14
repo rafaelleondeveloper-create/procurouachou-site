@@ -1,79 +1,41 @@
-<!doctype html>
-<html lang="pt-BR">
-<head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width,initial-scale=1">
-  <meta name="description" content="Encontre profissionais qualificados perto de você com o ProcurouAchou.">
-  <meta name="theme-color" content="#0875ed">
-  <title>ProcurouAchou | Procurou, achou, resolveu.</title>
-  <link rel="icon" href="assets/procurouachou-symbol-only.png">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="style.css">
-  <script src="script.js" defer></script>
-</head>
-<body>
-  <header class="header">
-    <div class="container header-inner">
-      <a class="brand" href="#inicio" aria-label="ProcurouAchou - início">
-        <img src="assets/procurouachou-symbol-only.png" alt="Símbolo ProcurouAchou">
-      </a>
-      <button class="menu-button" aria-label="Abrir menu" aria-expanded="false">☰</button>
-      <nav aria-label="Navegação principal"><a href="#app">Conheça o app</a><a href="#como-funciona">Como funciona</a><a href="#categorias">Categorias</a><a href="#para-quem">Para quem é</a></nav>
-      <a class="button button-small" href="#baixar">Baixar o app →</a>
-    </div>
-  </header>
+const header = document.querySelector('.header');
+const menuButton = document.querySelector('.menu-button');
+const nav = document.querySelector('.header nav');
 
-  <main>
-    <section class="hero" id="inicio">
-      <div class="hero-glow hero-glow-one"></div><div class="hero-glow hero-glow-two"></div>
-      <div class="container hero-grid">
-        <div class="hero-copy reveal">
-          <div class="eyebrow"><span>●</span> Serviços de confiança perto de você</div>
-          <h1>Precisou de um serviço?<br><em>Procurou, achou.</em></h1>
-          <div class="brand-slogan">PROCUROU, ACHOU, RESOLVEU.</div>
-          <p>Encontre profissionais qualificados para cuidar do que você precisa. Rápido, seguro e sem complicação.</p>
-          <div class="hero-actions"><a class="button" href="#baixar">Baixar o aplicativo →</a><a class="text-link" href="#profissional"><span>💼</span> Quero trabalhar pelo app</a></div>
-          <div class="trust-row"><span>🛡️ Confiança</span><span>⚡ Rapidez</span><span>☆ Qualidade</span><span>⌖ Perto de você</span></div>
-        </div>
-        <div class="phone-wrap reveal" aria-label="Demonstração da tela do aplicativo">
-          <div class="phone-aura"></div>
-          <div class="real-phone"><span class="phone-speaker"></span><img src="assets/screens/inicio.png" alt="Tela inicial real do ProcurouAchou"></div>
-          <div class="float-card float-rating"><span>☆</span><div><b>Avaliações reais</b><small>Escolha com confiança</small></div></div>
-          <div class="float-card float-found"><span>✓</span><div><b>Converse pelo app</b><small>Tudo em um só lugar</small></div></div>
-        </div>
-      </div>
-    </section>
+menuButton?.addEventListener('click', () => {
+  const open = nav.classList.toggle('open');
+  menuButton.setAttribute('aria-expanded', String(open));
+  menuButton.textContent = open ? '×' : '☰';
+});
 
-    <section class="numbers"><div class="container numbers-grid"><div><b>+30</b><span>categorias de serviços</span></div><div><b>2 lados</b><span>cliente e profissional</span></div><div><b>100%</b><span>feito para ser simples</span></div><div><b>1 app</b><span>tudo em um só lugar</span></div></div></section>
+nav?.querySelectorAll('a').forEach(link => link.addEventListener('click', () => {
+  nav.classList.remove('open');
+  menuButton?.setAttribute('aria-expanded', 'false');
+  if (menuButton) menuButton.textContent = '☰';
+}));
 
-    <section class="section app-showcase" id="app">
-      <div class="container">
-        <div class="section-heading centered reveal"><span class="kicker">O APLICATIVO POR DENTRO</span><h2>Bonito, simples e feito para resolver</h2><p>Uma experiência completa para encontrar, comparar, conversar e contratar profissionais na sua região.</p></div>
-        <div class="screen-grid">
-          <article class="screen-card"><div class="screen-device"><img src="assets/screens/busca.png" alt="Busca de profissionais"></div><div class="screen-copy"><span>01</span><h3>Busca inteligente</h3><p>Encontre profissionais por serviço, categoria e localização.</p></div></article>
-          <article class="screen-card"><div class="screen-device"><img src="assets/screens/perfil.png" alt="Perfil profissional"></div><div class="screen-copy"><span>02</span><h3>Perfil completo</h3><p>Conheça serviços, confiança e disponibilidade antes de contratar.</p></div></article>
-          <article class="screen-card"><div class="screen-device"><img src="assets/screens/avaliacoes.png" alt="Avaliações dos clientes"></div><div class="screen-copy"><span>03</span><h3>Avaliações verificadas</h3><p>Veja experiências reais e escolha com mais tranquilidade.</p></div></article>
-          <article class="screen-card"><div class="screen-device"><img src="assets/screens/conversas.png" alt="Conversas no aplicativo"></div><div class="screen-copy"><span>04</span><h3>Conversa direta</h3><p>Negocie propostas e acompanhe seus serviços pelo aplicativo.</p></div></article>
-        </div>
-        <div class="showcase-proof"><div>🛡️ <span><b>Mais segurança</b><small>Perfis e histórico em um só lugar</small></span></div><div>☆ <span><b>Decisões melhores</b><small>Avaliações detalhadas de clientes</small></span></div><div>⚡ <span><b>Menos demora</b><small>Busca e conversa sem complicação</small></span></div></div>
-      </div>
-    </section>
+window.addEventListener('scroll', () => header?.classList.toggle('scrolled', scrollY > 16), { passive: true });
 
-    <section class="section categories" id="categorias"><div class="container"><div class="section-heading centered reveal"><span class="kicker">ENCONTRE O QUE PRECISA</span><h2>Um profissional para cada necessidade</h2><p>Dos pequenos reparos aos grandes projetos, encontre especialistas prontos para ajudar.</p></div><div class="services-grid"><article class="service-card"><span>⚡</span><div><h3>Eletricista</h3><p>Instalações e reparos</p></div><b>→</b></article><article class="service-card"><span>💧</span><div><h3>Encanador</h3><p>Vazamentos e manutenção</p></div><b>→</b></article><article class="service-card"><span>❄</span><div><h3>Ar-condicionado</h3><p>Instalação e limpeza</p></div><b>→</b></article><article class="service-card"><span>🔧</span><div><h3>Montador</h3><p>Montagem de móveis</p></div><b>→</b></article><article class="service-card"><span>🖌</span><div><h3>Pintor</h3><p>Pintura e acabamento</p></div><b>→</b></article><article class="service-card"><span>🌿</span><div><h3>Jardinagem</h3><p>Poda e manutenção</p></div><b>→</b></article><article class="service-card"><span>✨</span><div><h3>Limpeza</h3><p>Residencial e comercial</p></div><b>→</b></article><article class="service-card"><span>⌂</span><div><h3>Reformas</h3><p>Do pequeno ao grande reparo</p></div><b>→</b></article></div><div class="category-cta">Não encontrou o serviço? <a href="#baixar">Veja todas as categorias no app →</a></div></div></section>
+const observer = new IntersectionObserver(entries => {
+  entries.forEach(entry => {
+    if (entry.isIntersecting) {
+      entry.target.classList.add('visible');
+      observer.unobserve(entry.target);
+    }
+  });
+}, { threshold: 0.12 });
 
-    <section class="section how" id="como-funciona"><div class="container"><div class="section-heading centered reveal"><span class="kicker">SIMPLES DE VERDADE</span><h2>Do problema à solução em 3 passos</h2><p>Você explica o que precisa. O ProcurouAchou aproxima você de quem sabe fazer.</p></div><div class="steps"><article><span class="step-icon">⌕<i>1</i></span><h3>Encontre o serviço</h3><p>Escolha a categoria e conte o que você precisa resolver.</p></article><div class="step-line"></div><article><span class="step-icon">⌖<i>2</i></span><h3>Compare profissionais</h3><p>Veja perfis, especialidades e avaliações de quem está por perto.</p></article><div class="step-line"></div><article><span class="step-icon">✓<i>3</i></span><h3>Contrate com confiança</h3><p>Converse, combine os detalhes e acompanhe tudo pelo aplicativo.</p></article></div></div></section>
+document.querySelectorAll('.reveal').forEach(element => observer.observe(element));
 
-    <section class="section audience" id="para-quem"><div class="container audience-grid"><div class="audience-intro reveal"><span class="kicker">UM APP, DUAS SOLUÇÕES</span><h2>Bom para quem precisa.<br>Melhor para quem faz.</h2><p>O ProcurouAchou foi criado para simplificar a vida de clientes e abrir novas oportunidades para profissionais.</p></div><article class="audience-card client"><span class="audience-icon">👤</span><small>PARA CLIENTES</small><h3>Resolva sem perder tempo</h3><ul><li>✓ Encontre profissionais por categoria</li><li>✓ Veja avaliações e informações do perfil</li><li>✓ Organize seus pedidos em um só lugar</li></ul><a href="#baixar">Quero contratar →</a></article><article class="audience-card pro" id="profissional"><span class="audience-icon">💼</span><small>PARA PROFISSIONAIS</small><h3>Mais visibilidade. Mais clientes.</h3><ul><li>✓ Divulgue seu trabalho na sua região</li><li>✓ Receba novas oportunidades</li><li>✓ Construa sua reputação no app</li></ul><a href="#baixar">Quero ser profissional →</a></article></div></section>
-
-    <section class="section benefits"><div class="container benefits-grid"><div class="benefits-visual"><div class="shield-orbit"><span>🛡</span><i class="orbit orbit-one">☆</i><i class="orbit orbit-two">✓</i><i class="orbit orbit-three">👤</i></div></div><div class="benefits-copy reveal"><span class="kicker">CONFIANÇA EM CADA ESCOLHA</span><h2>Feito para você contratar com mais tranquilidade</h2><div class="benefit-list"><article><span>🛡</span><div><h3>Perfis mais completos</h3><p>Conheça a experiência, especialidades e informações do profissional antes de escolher.</p></div></article><article><span>☆</span><div><h3>Reputação construída no app</h3><p>Avaliações ajudam você a tomar uma decisão com mais segurança.</p></div></article><article><span>⌖</span><div><h3>Conexões na sua região</h3><p>Descubra quem pode atender perto de onde você está.</p></div></article></div></div></div></section>
-
-    <section class="section faq" id="duvidas"><div class="container faq-grid"><div class="reveal"><span class="kicker">DÚVIDAS FREQUENTES</span><h2>Tudo o que você precisa saber</h2><p>Ainda ficou com alguma dúvida? Nossa equipe estará pronta para ajudar.</p><a class="text-link" href="mailto:contato@procurouachouapp.com.br">Falar com a equipe →</a></div><div class="faq-list"><details><summary>O que é o ProcurouAchou?<span>+</span></summary><p>É um aplicativo que conecta pessoas que precisam de serviços a profissionais de diferentes áreas.</p></details><details><summary>Como encontro um profissional?<span>+</span></summary><p>Escolha uma categoria, informe o que precisa e consulte profissionais da sua região.</p></details><details><summary>Posso me cadastrar como profissional?<span>+</span></summary><p>Sim. Crie seu perfil, informe suas especialidades e aumente sua visibilidade.</p></details><details><summary>O aplicativo já está disponível?<span>+</span></summary><p>O ProcurouAchou está chegando. Entre em contato para ser avisado no lançamento.</p></details></div></div></section>
-
-    <section class="download" id="baixar"><div class="download-glow"></div><div class="container download-inner"><div><span class="kicker kicker-light">EM BREVE NO SEU CELULAR</span><h2>Seu próximo serviço começa aqui.</h2><p>Seja para encontrar um profissional ou conquistar novos clientes, o ProcurouAchou vai ajudar você.</p><div class="store-row"><a href="mailto:contato@procurouachouapp.com.br?subject=Quero saber do lançamento"><span>▶</span><div><small>EM BREVE NO</small><b>Google Play</b></div></a><a href="mailto:contato@procurouachouapp.com.br?subject=Quero saber do lançamento"><span>●</span><div><small>EM BREVE NA</small><b>App Store</b></div></a></div></div><div class="download-mark"><img src="assets/procurouachou-symbol-only.png" alt="Símbolo oficial do ProcurouAchou"><small>PROCUROU, ACHOU, RESOLVEU.</small></div></div></section>
-  </main>
-
-  <footer><div class="container footer-top"><div><a class="brand brand-light" href="#inicio"><img src="assets/procurouachou-symbol-only.png" alt="Símbolo ProcurouAchou"></a><p>Procurou, achou, resolveu.</p><span>procurouachouapp.com.br</span></div><div><h3>Navegação</h3><a href="#app">Conheça o app</a><a href="#como-funciona">Como funciona</a><a href="#categorias">Categorias</a></div><div><h3>Contato</h3><a href="mailto:contato@procurouachouapp.com.br">contato@procurouachouapp.com.br</a><a href="#duvidas">Perguntas frequentes</a></div><div><h3>Legal</h3><a href="#">Política de privacidade</a><a href="#">Termos de uso</a></div></div><div class="container footer-bottom"><span>© 2026 ProcurouAchou. Todos os direitos reservados.</span><span>Feito no Brasil 🇧🇷</span></div></footer>
-</body>
-</html>
+// Premium pointer depth on desktop
+const phone = document.querySelector('.real-phone');
+const phoneWrap = document.querySelector('.phone-wrap');
+if (phone && phoneWrap && matchMedia('(pointer:fine)').matches) {
+  phoneWrap.addEventListener('pointermove', event => {
+    const box = phoneWrap.getBoundingClientRect();
+    const x = (event.clientX - box.left) / box.width - .5;
+    const y = (event.clientY - box.top) / box.height - .5;
+    phone.style.transform = `perspective(1000px) rotateY(${x * 10}deg) rotateX(${-y * 8}deg) translateY(-5px)`;
+  });
+  phoneWrap.addEventListener('pointerleave', () => phone.removeAttribute('style'));
+}
