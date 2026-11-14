@@ -1,32 +1,28 @@
-SITE PROCUROUACHOU — VERSÃO PREMIUM 2026 COMPLETA
+PROCUROUACHOU — SITE INSTITUCIONAL ATUALIZADO | NOVEMBRO 2026
 
-Como visualizar:
-1. Extraia o arquivo ZIP.
-2. Abra o arquivo index.html com Google Chrome, Edge ou Firefox.
+ARQUIVOS
+- index.html: página principal
+- style.css: identidade visual e responsividade
+- script.js: menu móvel e transições
+- assets/: logomarca e capturas de tela preservadas do site original
+- privacidade/index.html: política de privacidade recebida no ZIP anterior
 
-Como publicar:
-1. Acesse o painel da hospedagem do domínio procurouachouapp.com.br.
-2. Abra a pasta pública do site, normalmente public_html ou www.
-3. Envie index.html, style.css, script.js e a pasta assets.
-4. Mantenha exatamente os mesmos nomes e a mesma organização das pastas.
+PUBLICAÇÃO NO GITHUB PAGES
+1. Faça backup dos arquivos atuais do repositório.
+2. Envie TODO o conteúdo desta pasta para a raiz do repositório que publica o site (não apenas index.html). Preserve os caminhos e nomes.
+3. Verifique Settings > Pages e o domínio personalizado procurouachouapp.com.br.
+4. Aguarde a publicação e teste os links, a versão mobile e o formulário.
 
-Arquivos:
-- index.html: conteúdo e estrutura do site.
-- style.css: cores, tamanhos, responsividade e animações.
-- script.js: menu para celular e efeitos de entrada.
-- assets/: logomarca e ícones do ProcurouAchou.
-- assets/screens/: sete telas reais do aplicativo.
+CONTATO
+O formulário envia via FormSubmit (serviço de terceiros) para procurouachouapp@gmail.com.
+IMPORTANTE: para ativar o recebimento, faça um envio de teste com o site publicado e CONFIRME a autorização pelo e-mail que o FormSubmit enviar à caixa de entrada procurouachouapp@gmail.com. Antes da confirmação, não presuma que mensagens chegam. Teste inclusive a pasta spam. O serviço pode apresentar CAPTCHA e página de confirmação próprios.
+Não coloque tokens ou senhas de SMTP em arquivos de um site estático.
 
-Melhorias desta versão:
-- Visual premium com fundo escuro e iluminação nas cores da marca.
-- Símbolo oficial ProcurouAchou sem o nome, conforme identidade atualizada.
-- Telas reais do aplicativo em celulares premium.
-- Avaliação de Bruno corrigida para “ÓTIMO PROFISSIONAL, RECOMENDO!”.
-- Cards modernos com vidro, sombras e interações suaves.
-- Menu e layout totalmente responsivos.
-- Animações de entrada e movimentos adaptados para acessibilidade.
+CONFIRMAÇÕES ANTES DE PUBLICAR
+- Revise se o texto de privacidade cobre efetivamente o formulário terceirizado FormSubmit; atualize com assessoria jurídica se necessário.
+- O site não anuncia lojas de aplicativo como disponíveis: substitua somente quando receber links oficiais.
+- Preços e planos do Achou Beleza não são apresentados como ativos, pois estão em evolução.
+- Imagens de telas correspondem aos recursos fornecidos no ZIP original e podem diferir das telas novas do app.
+- O ZIP original não continha capturas recentes do AchouComercio ou do painel financeiro premium.
 
-Contato configurado no site:
-contato@procurouachouapp.com.br
-
-Antes do lançamento, substitua os links “Em breve” pelos endereços oficiais do aplicativo na Google Play e App Store.
+Foi incluída a página /excluir-conta/ para dar destino ao link já mencionado na Política de Privacidade. Confira os procedimentos efetivos de exclusão e prazos com sua equipe antes de publicar.
