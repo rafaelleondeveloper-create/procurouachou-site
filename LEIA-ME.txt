@@ -1,28 +1,29 @@
-PROCUROUACHOU — SITE INSTITUCIONAL ATUALIZADO | NOVEMBRO 2026
+PÁGINA DE TERMOS DE SERVIÇO — PROCUROUACHOU
 
-ARQUIVOS
-- index.html: página principal
-- style.css: identidade visual e responsividade
-- script.js: menu móvel e transições
-- assets/: logomarca e capturas de tela preservadas do site original
-- privacidade/index.html: política de privacidade recebida no ZIP anterior
+ARQUIVO PRONTO
+  terms/index.html
 
-PUBLICAÇÃO NO GITHUB PAGES
-1. Faça backup dos arquivos atuais do repositório.
-2. Envie TODO o conteúdo desta pasta para a raiz do repositório que publica o site (não apenas index.html). Preserve os caminhos e nomes.
-3. Verifique Settings > Pages e o domínio personalizado procurouachouapp.com.br.
-4. Aguarde a publicação e teste os links, a versão mobile e o formulário.
+COMO PUBLICAR NO SITE ATUAL (GITHUB PAGES)
+1. Abra o repositório que publica procurouachouapp.com.br.
+2. Na mesma pasta onde estão index.html, style.css e a pasta assets, crie a pasta "terms".
+3. Coloque o arquivo index.html deste pacote dentro da pasta terms.
+4. Confirme que o arquivo oficial da logo já existe em:
+   assets/procurouachou-symbol-only.png
+5. Faça o commit/publicação e aguarde a atualização do GitHub Pages.
+6. Teste em janela anônima:
+   https://procurouachouapp.com.br/terms/
 
-CONTATO
-O formulário envia via FormSubmit (serviço de terceiros) para procurouachouapp@gmail.com.
-IMPORTANTE: para ativar o recebimento, faça um envio de teste com o site publicado e CONFIRME a autorização pelo e-mail que o FormSubmit enviar à caixa de entrada procurouachouapp@gmail.com. Antes da confirmação, não presuma que mensagens chegam. Teste inclusive a pasta spam. O serviço pode apresentar CAPTCHA e página de confirmação próprios.
-Não coloque tokens ou senhas de SMTP em arquivos de um site estático.
+NO GOOGLE PLAY CONSOLE
+Use exatamente:
+  https://procurouachouapp.com.br/terms/
 
-CONFIRMAÇÕES ANTES DE PUBLICAR
-- Revise se o texto de privacidade cobre efetivamente o formulário terceirizado FormSubmit; atualize com assessoria jurídica se necessário.
-- O site não anuncia lojas de aplicativo como disponíveis: substitua somente quando receber links oficiais.
-- Preços e planos do Achou Beleza não são apresentados como ativos, pois estão em evolução.
-- Imagens de telas correspondem aos recursos fornecidos no ZIP original e podem diferir das telas novas do app.
-- O ZIP original não continha capturas recentes do AchouComercio ou do painel financeiro premium.
+Não acrescente # ao final. O # não cria a página e não corrige o erro 404.
 
-Foi incluída a página /excluir-conta/ para dar destino ao link já mencionado na Política de Privacidade. Confira os procedimentos efetivos de exclusão e prazos com sua equipe antes de publicar.
+VERIFICAÇÃO
+A página precisa abrir sem login, em computador e celular, e retornar HTTP 200.
+
+IMPORTANTE
+O conteúdo foi preparado com base nas informações públicas atuais do
+ProcurouAchou e na legislação brasileira. Antes do lançamento comercial,
+é recomendável revisão por profissional jurídico, principalmente se houver
+novas cobranças, assinaturas ou funções.
