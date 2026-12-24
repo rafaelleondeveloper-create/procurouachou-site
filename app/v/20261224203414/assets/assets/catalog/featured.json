@@ -1,0 +1,28 @@
+{
+  "categoryIds": [
+    "construcao-civil",
+    "climatizacao-e-refrigeracao",
+    "automotivo",
+    "limpeza-e-conservacao",
+    "beleza-e-saude",
+    "marketing-e-tecnologia",
+    "servicos-domesticos"
+  ],
+  "professionIds": [
+    "eletricista",
+    "encanador",
+    "pedreiro",
+    "pintor",
+    "mecanico",
+    "diarista",
+    "montador-de-moveis"
+  ],
+  "emergencyProfessionIds": [
+    "eletricista",
+    "encanador",
+    "tecnico-em-refrigeracao",
+    "mecanico",
+    "borracheiro",
+    "chaveiro"
+  ]
+}
