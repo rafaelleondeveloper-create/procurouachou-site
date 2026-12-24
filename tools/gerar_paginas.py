@@ -98,16 +98,16 @@ def page(title, desc, path, body, data):
     return f'''<!doctype html>
 <html lang="pt-BR">
 <head>
-<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#07162e">
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#ffffff">
 <title>{e(title)}</title><meta name="description" content="{e(desc)}"><link rel="canonical" href="{SITE}{path}">
 <meta property="og:type" content="website"><meta property="og:locale" content="pt_BR"><meta property="og:title" content="{e(title)}"><meta property="og:description" content="{e(desc)}"><meta property="og:url" content="{SITE}{path}"><meta property="og:image" content="{SITE}/assets/procurouachou-symbol-only.png">
 <meta name="apple-itunes-app" content="app-id=6824695427"><link rel="icon" href="/assets/procurouachou-symbol-only.png">
-<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet"><link rel="stylesheet" href="/style.css"><script defer src="/script.js"></script>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet"><link rel="stylesheet" href="/style.css?v=3"><script defer src="/script.js?v=3"></script>
 <script type="application/ld+json">{ld}</script>
 </head>
 <body>
 <a class="skip" href="#conteudo">Pular para conteúdo</a>
-<header class="site-header"><div class="container nav-wrap"><a class="logo" href="/" aria-label="ProcurouAchou, início"><img src="/assets/procurouachou-symbol-only.png" alt=""><span>Procurou<span class="logo-green">Achou</span><small>PROCUROU. ACHOU. RESOLVEU.</small></span></a><nav class="nav" id="main-nav" aria-label="Navegação principal"><a href="/#como-funciona">Como funciona</a><a href="/servicos/">Serviços</a><a href="/#oportunidades">Profissionais</a><a href="/#duvidas">Dúvidas</a><a href="/#contato">Contato</a></nav><a class="nav-login" href="/app/">Entrar</a><a class="nav-cta" href="/#baixar">Baixar o app</a><button class="menu-toggle" type="button" aria-label="Abrir menu" aria-controls="main-nav" aria-expanded="false"><span></span><span></span><span></span></button></div></header>
+<header class="site-header"><div class="container nav-wrap"><a class="logo" href="/" aria-label="ProcurouAchou, início"><img src="/assets/procurouachou-symbol-only.png" alt="" width="42" height="42"><span>Procurou<span class="logo-green">Achou</span></span></a><nav class="nav" id="main-nav" aria-label="Navegação principal"><a href="/#areas">O que tem no app</a><a href="/servicos/">Serviços</a><a href="/#parceiros">Para parceiros</a><a href="/#duvidas">Dúvidas</a><a href="/#contato">Contato</a></nav><a class="btn btn-primary nav-login" href="/app/" data-conta="Minha conta">Entrar</a><button class="menu-toggle" type="button" aria-label="Abrir menu" aria-controls="main-nav" aria-expanded="false"><span></span><span></span></button></div></header>
 <main id="conteudo">{body}</main>
 <footer class="footer"><div class="container footer-bottom"><span>© <span id="year">2026</span> ProcurouAchou · Sousa, Paraíba</span><span class="footer-links"><a href="/servicos/">Serviços</a> <a href="/privacidade/">Privacidade</a> <a href="/terms/">Termos</a> <a href="/excluir-conta/">Excluir conta</a></span></div></footer>
 </body></html>
@@ -124,7 +124,7 @@ def card(slug): return f'<a class="category" href="/servicos/{slug}/"><span aria
 for slug, (name, icon, intro, common, tell, tip, related) in S.items():
     path = f'/servicos/{slug}/'
     body = f'''
-<section class="page-hero"><div class="container"><nav class="crumbs" aria-label="Caminho"><a href="/">Início</a> › <a href="/servicos/">Serviços</a></nav><h1>{e(name)} em Sousa e região</h1><p>{e(intro)} Conte o problema no ProcurouAchou, receba propostas e escolha com calma.</p>{stores()}<p class="page-note">Grátis para pedir orçamento e sem compromisso de contratar.</p></div></section>
+<section class="page-hero"><div class="container"><nav class="crumbs" aria-label="Caminho"><a href="/">Início</a> › <a href="/servicos/">Serviços</a></nav><h1>{e(name)} em Sousa e região</h1><p>{e(intro)} Conte o problema no ProcurouAchou, receba propostas e escolha com calma.</p><a class="btn btn-primary btn-big" href="/app/" data-conta="Abrir minha conta">Entrar e pedir orçamento</a>{stores()}<p class="page-note">Grátis para pedir orçamento e sem compromisso de contratar.</p></div></section>
 <section class="section page-body"><div class="container page-grid"><div><h2>Serviços mais comuns</h2>{ul(common)}</div><div><h2>O que contar no pedido</h2>{ul(tell)}</div><div class="page-tip"><h2>Antes de contratar</h2><p>{e(tip)}</p></div></div></section>
 <section class="section categories"><div class="container"><div class="section-heading"><h2>Veja também</h2></div><div class="category-grid">{''.join(map(card, related))}</div><p class="category-hint">A disponibilidade de profissionais varia conforme a cidade. <a href="/servicos/">Ver todos os serviços</a></p></div></section>'''
     data = {'@context': 'https://schema.org', '@graph': [
