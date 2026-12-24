@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <base href="/app/">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0b1f3a">
+  <meta name="robots" content="noindex">
+  <title>Entrar | ProcurouAchou</title>
+  <link rel="icon" href="assets/assets/branding/logo_symbol.png">
+  <style>
+    #abrindo{position:fixed;inset:0;display:grid;place-content:center;justify-items:center;gap:16px;background:#fff;color:#13243b;font:600 16px/1.5 system-ui,sans-serif}
+    #abrindo img{width:72px}
+  </style>
+</head>
+<body>
+  <div id="abrindo" role="status"><img src="assets/assets/branding/logo_symbol.png" alt="">Abrindo o ProcurouAchou…</div>
+  <script>addEventListener('flutter-first-frame', () => document.getElementById('abrindo')?.remove());</script>
+  <script src="flutter_bootstrap.js" async></script>
+</body>
+</html>
