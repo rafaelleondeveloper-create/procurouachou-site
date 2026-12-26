@@ -1,0 +1,15 @@
+main{max-width:620px}
+.person{background:#fff;border:1px solid var(--line);border-radius:20px;overflow:hidden;text-align:center}
+.person header{background:linear-gradient(135deg,#041b40,#062b63 50%,#087e87);color:#fff;padding:26px 18px 22px}
+.avatar{display:grid;place-items:center;width:104px;height:104px;margin:0 auto 14px;border-radius:50%;background:#fff;color:var(--green);font-size:40px;font-weight:700;object-fit:cover;overflow:hidden}
+.person h1{font-size:25px;line-height:1.2;margin:0;overflow-wrap:anywhere}
+.person header p{margin:5px 0 0}
+.person .facts{justify-content:center;padding:14px 16px;margin:0}
+.block{background:#fff;border:1px solid var(--line);border-radius:20px;padding:18px;margin-top:12px}
+.block h2{font-size:17px;margin:0 0 8px}
+.block p{margin:0;color:var(--muted);white-space:pre-line;overflow-wrap:anywhere}
+.services{display:flex;flex-wrap:wrap;gap:8px;list-style:none;margin:0;padding:0}
+.services li{background:var(--soft);border-radius:99px;padding:7px 13px;font-size:14px;font-weight:600;overflow-wrap:anywhere}
+.apps{display:flex;flex-wrap:wrap;gap:4px 20px;margin-top:8px}
+.apps a{color:var(--blue);font-weight:700;padding:8px 0}
+.buy .btn{max-width:590px;margin:0 auto}
