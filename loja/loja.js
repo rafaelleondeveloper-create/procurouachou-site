@@ -37,8 +37,12 @@
     const today = hours[day];
     const before = hours[day === 1 ? 7 : day - 1];
     if (before && before.end < before.start && minute < before.end) return ['open', `Aberto até ${clock(before.end)}`];
+    if (today && minute >= today.breakStart && minute < today.breakEnd) {
+      const lunch = today.breakStart >= 660 && today.breakStart <= 840;
+      return ['', `${lunch ? 'Fechado para almoço' : 'Em intervalo'}, volta às ${clock(today.breakEnd)}`];
+    }
     if (today && minute >= today.start && (today.end < today.start || minute < today.end)) {
-      return ['open', today.start === 0 && today.end === 1440 ? 'Aberto o dia todo' : `Aberto até ${clock(today.end)}`];
+      return ['open', today.start === 0 && today.end === 1440 ? 'Aberto o dia todo' : `Aberto até ${clock(minute < today.breakStart ? today.breakStart : today.end)}`];
     }
     return ['', today && minute < today.start ? `Abre às ${clock(today.start)}` : 'Fechado agora'];
   }
