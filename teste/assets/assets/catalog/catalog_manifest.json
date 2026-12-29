@@ -1,0 +1,64 @@
+{
+  "sourceFile": "Prestadores.xlsx",
+  "categoryCount": 14,
+  "professionCount": 133,
+  "keywordCount": 316,
+  "categories": [
+    {
+      "name": "Construção Civil",
+      "count": 19
+    },
+    {
+      "name": "Climatização e Refrigeração",
+      "count": 7
+    },
+    {
+      "name": "Manutenção e Assistência Técnica",
+      "count": 9
+    },
+    {
+      "name": "Automotivo",
+      "count": 10
+    },
+    {
+      "name": "Limpeza e Conservação",
+      "count": 10
+    },
+    {
+      "name": "Beleza e Saúde",
+      "count": 12
+    },
+    {
+      "name": "Transporte",
+      "count": 7
+    },
+    {
+      "name": "Serviços Financeiros e Comerciais",
+      "count": 9
+    },
+    {
+      "name": "Marketing e Tecnologia",
+      "count": 10
+    },
+    {
+      "name": "Eventos",
+      "count": 9
+    },
+    {
+      "name": "Serviços Domésticos",
+      "count": 8
+    },
+    {
+      "name": "Educação",
+      "count": 5
+    },
+    {
+      "name": "Jurídico e Documentação",
+      "count": 5
+    },
+    {
+      "name": "Outros Serviços",
+      "count": 13
+    }
+  ]
+}
