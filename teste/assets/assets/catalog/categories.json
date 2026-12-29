@@ -1,0 +1,362 @@
+[
+  {
+    "id": "cat_construcao_civil",
+    "name": {
+      "pt": "Construção Civil e Reformas"
+    },
+    "slug": "construcao-civil-e-reformas",
+    "icon": "hard-hat",
+    "color": "#EA580C",
+    "description": "Obras, reformas, acabamento, madeira, metal e vidro.",
+    "order": 1,
+    "popularity": 100,
+    "isFeatured": true,
+    "isActive": true,
+    "bannerUrl": null
+  },
+  {
+    "id": "cat_instalacoes_prediais",
+    "name": {
+      "pt": "Instalações Elétricas e Hidráulicas"
+    },
+    "slug": "instalacoes-eletricas-e-hidraulicas",
+    "icon": "wrench",
+    "color": "#0EA5E9",
+    "description": "Elétrica, hidráulica, saneamento e instalações técnicas prediais.",
+    "order": 2,
+    "popularity": 99,
+    "isFeatured": true,
+    "isActive": true,
+    "bannerUrl": null
+  },
+  {
+    "id": "cat_climatizacao_refrigeracao",
+    "name": {
+      "pt": "Climatização e Refrigeração"
+    },
+    "slug": "climatizacao-e-refrigeracao",
+    "icon": "snowflake",
+    "color": "#06B6D4",
+    "description": "Ar-condicionado e refrigeração doméstica e comercial.",
+    "order": 3,
+    "popularity": 98,
+    "isFeatured": true,
+    "isActive": true,
+    "bannerUrl": null
+  },
+  {
+    "id": "cat_manutencao_conservacao",
+    "name": {
+      "pt": "Manutenção, Limpeza e Conservação"
+    },
+    "slug": "manutencao-limpeza-e-conservacao",
+    "icon": "house",
+    "color": "#16A34A",
+    "description": "Manutenção predial, limpeza, pragas, jardins e conservação de ambientes.",
+    "order": 4,
+    "popularity": 97,
+    "isFeatured": true,
+    "isActive": true,
+    "bannerUrl": null
+  },
+  {
+    "id": "cat_automotivo",
+    "name": {
+      "pt": "Automotivo"
+    },
+    "slug": "automotivo",
+    "icon": "car",
+    "color": "#DC2626",
+    "description": "Mecânica, elétrica, pneus, estética e socorro para carros e motos.",
+    "order": 5,
+    "popularity": 96,
+    "isFeatured": true,
+    "isActive": true,
+    "bannerUrl": null
+  },
+  {
+    "id": "cat_tecnologia",
+    "name": {
+      "pt": "Tecnologia e Informática"
+    },
+    "slug": "tecnologia-e-informatica",
+    "icon": "monitor-smartphone",
+    "color": "#2563EB",
+    "description": "Software, suporte técnico, redes, segurança e infraestrutura digital.",
+    "order": 6,
+    "popularity": 95,
+    "isFeatured": true,
+    "isActive": true,
+    "bannerUrl": null
+  },
+  {
+    "id": "cat_saude_bem_estar",
+    "name": {
+      "pt": "Saúde e Bem-estar"
+    },
+    "slug": "saude-e-bem-estar",
+    "icon": "heart-pulse",
+    "color": "#E11D48",
+    "description": "Profissionais e estabelecimentos de saúde e bem-estar.",
+    "order": 7,
+    "popularity": 94,
+    "isFeatured": true,
+    "isActive": true,
+    "bannerUrl": null
+  },
+  {
+    "id": "cat_engenharia_arquitetura",
+    "name": {
+      "pt": "Engenharia, Arquitetura e Sustentabilidade"
+    },
+    "slug": "engenharia-arquitetura-e-sustentabilidade",
+    "icon": "briefcase-business",
+    "color": "#0F766E",
+    "description": "Projetos técnicos, arquitetura, topografia, energia e sustentabilidade.",
+    "order": 8,
+    "popularity": 93,
+    "isFeatured": true,
+    "isActive": true,
+    "bannerUrl": null
+  },
+  {
+    "id": "cat_consultoria_empresarial",
+    "name": {
+      "pt": "Consultoria, Jurídico e Serviços Empresariais"
+    },
+    "slug": "consultoria-juridico-e-servicos-empresariais",
+    "icon": "scale",
+    "color": "#7C3AED",
+    "description": "Consultoria, contabilidade, jurídico, RH, documentos e apoio empresarial.",
+    "order": 9,
+    "popularity": 92,
+    "isFeatured": true,
+    "isActive": true,
+    "bannerUrl": null
+  },
+  {
+    "id": "cat_comunicacao_marketing",
+    "name": {
+      "pt": "Comunicação, Marketing, Gráfica e Design"
+    },
+    "slug": "comunicacao-marketing-grafica-e-design",
+    "icon": "sparkles",
+    "color": "#9333EA",
+    "description": "Publicidade, marketing, conteúdo, design, impressão e fabricação digital.",
+    "order": 10,
+    "popularity": 91,
+    "isFeatured": true,
+    "isActive": true,
+    "bannerUrl": null
+  },
+  {
+    "id": "cat_educacao",
+    "name": {
+      "pt": "Educação e Treinamentos"
+    },
+    "slug": "educacao-e-treinamentos",
+    "icon": "graduation-cap",
+    "color": "#4F46E5",
+    "description": "Aulas, idiomas, cursos e treinamentos.",
+    "order": 11,
+    "popularity": 90,
+    "isFeatured": true,
+    "isActive": true,
+    "bannerUrl": null
+  },
+  {
+    "id": "cat_transporte",
+    "name": {
+      "pt": "Transporte, Fretes e Locações"
+    },
+    "slug": "transporte-fretes-e-locacoes",
+    "icon": "truck",
+    "color": "#0891B2",
+    "description": "Entregas, fretes, mudanças, transporte e locações.",
+    "order": 12,
+    "popularity": 89,
+    "isFeatured": true,
+    "isActive": true,
+    "bannerUrl": null
+  },
+  {
+    "id": "cat_seguranca_automacao",
+    "name": {
+      "pt": "Segurança e Automação"
+    },
+    "slug": "seguranca-e-automacao",
+    "icon": "shield",
+    "color": "#334155",
+    "description": "Vigilância, acesso, câmeras, alarmes, portões e automação.",
+    "order": 13,
+    "popularity": 88,
+    "isFeatured": false,
+    "isActive": true,
+    "bannerUrl": null
+  },
+  {
+    "id": "cat_eventos",
+    "name": {
+      "pt": "Eventos e Festas"
+    },
+    "slug": "eventos-e-festas",
+    "icon": "party-popper",
+    "color": "#DB2777",
+    "description": "Buffet, decoração, estrutura, cerimonial e equipes para eventos.",
+    "order": 14,
+    "popularity": 87,
+    "isFeatured": false,
+    "isActive": true,
+    "bannerUrl": null
+  },
+  {
+    "id": "cat_beleza_moda",
+    "name": {
+      "pt": "Beleza, Estética e Moda"
+    },
+    "slug": "beleza-estetica-e-moda",
+    "icon": "sparkles",
+    "color": "#EC4899",
+    "description": "Beleza, estética, costura, moda e cuidados pessoais.",
+    "order": 15,
+    "popularity": 86,
+    "isFeatured": false,
+    "isActive": true,
+    "bannerUrl": null
+  },
+  {
+    "id": "cat_cuidados",
+    "name": {
+      "pt": "Cuidados, Casa e Família"
+    },
+    "slug": "cuidados-casa-e-familia",
+    "icon": "house",
+    "color": "#F97316",
+    "description": "Cuidados pessoais e apoio doméstico.",
+    "order": 16,
+    "popularity": 85,
+    "isFeatured": false,
+    "isActive": true,
+    "bannerUrl": null
+  },
+  {
+    "id": "cat_pets",
+    "name": {
+      "pt": "Pets e Animais"
+    },
+    "slug": "pets-e-animais",
+    "icon": "pets",
+    "color": "#65A30D",
+    "description": "Cuidados, hospedagem, treinamento e atendimento para animais.",
+    "order": 17,
+    "popularity": 84,
+    "isFeatured": false,
+    "isActive": true,
+    "bannerUrl": null
+  },
+  {
+    "id": "cat_alimentacao",
+    "name": {
+      "pt": "Alimentação e Gastronomia"
+    },
+    "slug": "alimentacao-e-gastronomia",
+    "icon": "restaurant",
+    "color": "#D97706",
+    "description": "Comidas, confeitaria e profissionais de gastronomia.",
+    "order": 18,
+    "popularity": 83,
+    "isFeatured": false,
+    "isActive": true,
+    "bannerUrl": null
+  },
+  {
+    "id": "cat_servicos_gerais",
+    "name": {
+      "pt": "Serviços Gerais"
+    },
+    "slug": "servicos-gerais",
+    "icon": "wrench",
+    "color": "#64748B",
+    "description": "Apoio, montagem e pequenos serviços diversos.",
+    "order": 19,
+    "popularity": 82,
+    "isFeatured": false,
+    "isActive": true,
+    "bannerUrl": null
+  },
+  {
+    "id": "cat_imoveis",
+    "name": {
+      "pt": "Imóveis e Corretagem"
+    },
+    "slug": "imoveis-e-corretagem",
+    "icon": "house",
+    "color": "#0F766E",
+    "description": "Compra, venda e locação de imóveis.",
+    "order": 20,
+    "popularity": 60,
+    "isFeatured": false,
+    "isActive": true,
+    "bannerUrl": null
+  },
+  {
+    "id": "cat_seguros",
+    "name": {
+      "pt": "Seguros e Planos de Saúde"
+    },
+    "slug": "seguros-e-planos-de-saude",
+    "icon": "heart-pulse",
+    "color": "#0F766E",
+    "description": "Intermediação de seguros e planos de saúde.",
+    "order": 21,
+    "popularity": 60,
+    "isFeatured": false,
+    "isActive": true,
+    "bannerUrl": null
+  },
+  {
+    "id": "cat_mercado_financeiro",
+    "name": {
+      "pt": "Mercado Financeiro e Câmbio"
+    },
+    "slug": "mercado-financeiro-e-cambio",
+    "icon": "scale",
+    "color": "#0F766E",
+    "description": "Profissionais das áreas de investimentos e câmbio.",
+    "order": 22,
+    "popularity": 60,
+    "isFeatured": false,
+    "isActive": true,
+    "bannerUrl": null
+  },
+  {
+    "id": "cat_agro_negocios",
+    "name": {
+      "pt": "Agronegócio e Commodities"
+    },
+    "slug": "agronegocio-e-commodities",
+    "icon": "truck",
+    "color": "#0F766E",
+    "description": "Intermediação de grãos, insumos e outras mercadorias agrícolas.",
+    "order": 23,
+    "popularity": 60,
+    "isFeatured": false,
+    "isActive": true,
+    "bannerUrl": null
+  },
+  {
+    "id": "cat_intermediacao_comercial",
+    "name": {
+      "pt": "Intermediação Comercial e Comércio Exterior"
+    },
+    "slug": "intermediacao-comercial-e-comercio-exterior",
+    "icon": "briefcase-business",
+    "color": "#0F766E",
+    "description": "Intermediação de produtos, empresas e operações comerciais.",
+    "order": 24,
+    "popularity": 60,
+    "isFeatured": false,
+    "isActive": true,
+    "bannerUrl": null
+  }
+]

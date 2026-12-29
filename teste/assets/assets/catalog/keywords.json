@@ -1,0 +1,1115 @@
+{
+  "azulejista": [
+    "azulejista"
+  ],
+  "construção civil": [
+    "azulejista",
+    "calheiro",
+    "carpinteiro",
+    "drywall",
+    "eletricista",
+    "encanador",
+    "gesseiro",
+    "impermeabilizador",
+    "instalador-de-cerca-eletrica",
+    "instalador-de-pisos",
+    "marceneiro",
+    "mestre-de-obras",
+    "pedreiro",
+    "pintor",
+    "serralheiro",
+    "servente-de-pedreiro",
+    "soldador",
+    "tecnico-em-energia-solar",
+    "vidraceiro"
+  ],
+  "calheiro": [
+    "calheiro"
+  ],
+  "carpinteiro": [
+    "carpinteiro"
+  ],
+  "drywall": [
+    "drywall"
+  ],
+  "eletricista": [
+    "eletricista",
+    "eletricista-automotivo"
+  ],
+  "energia": [
+    "eletricista",
+    "tecnico-em-energia-solar"
+  ],
+  "tomada": [
+    "eletricista"
+  ],
+  "chuveiro": [
+    "eletricista"
+  ],
+  "disjuntor": [
+    "eletricista"
+  ],
+  "curto": [
+    "eletricista"
+  ],
+  "fio": [
+    "eletricista"
+  ],
+  "instalação elétrica": [
+    "eletricista"
+  ],
+  "110v": [
+    "eletricista"
+  ],
+  "220v": [
+    "eletricista"
+  ],
+  "encanador": [
+    "encanador"
+  ],
+  "vazamento": [
+    "encanador"
+  ],
+  "cano": [
+    "encanador"
+  ],
+  "pia": [
+    "encanador"
+  ],
+  "torneira": [
+    "encanador"
+  ],
+  "água": [
+    "encanador",
+    "limpeza-de-caixas-d-agua"
+  ],
+  "caixa d'água": [
+    "encanador"
+  ],
+  "encanamento": [
+    "encanador"
+  ],
+  "gesseiro": [
+    "gesseiro"
+  ],
+  "impermeabilizador": [
+    "impermeabilizador"
+  ],
+  "instalador de cerca elétrica": [
+    "instalador-de-cerca-eletrica"
+  ],
+  "instalador": [
+    "instalador-de-cerca-eletrica",
+    "instalador-de-pisos",
+    "instalador-de-moveis-planejados",
+    "instalador-de-peliculas",
+    "instalador-de-toldos"
+  ],
+  "cerca": [
+    "instalador-de-cerca-eletrica"
+  ],
+  "elétrica": [
+    "instalador-de-cerca-eletrica",
+    "auto-eletrica"
+  ],
+  "instalador de pisos": [
+    "instalador-de-pisos"
+  ],
+  "pisos": [
+    "instalador-de-pisos"
+  ],
+  "marceneiro": [
+    "marceneiro"
+  ],
+  "mestre de obras": [
+    "mestre-de-obras"
+  ],
+  "mestre": [
+    "mestre-de-obras"
+  ],
+  "obras": [
+    "mestre-de-obras"
+  ],
+  "pedreiro": [
+    "pedreiro",
+    "servente-de-pedreiro"
+  ],
+  "obra": [
+    "pedreiro",
+    "limpeza-pos-obra"
+  ],
+  "reforma": [
+    "pedreiro"
+  ],
+  "alvenaria": [
+    "pedreiro"
+  ],
+  "parede": [
+    "pedreiro",
+    "pintor"
+  ],
+  "cimento": [
+    "pedreiro"
+  ],
+  "tijolo": [
+    "pedreiro"
+  ],
+  "pintor": [
+    "pintor",
+    "pintor-automotivo"
+  ],
+  "pintura": [
+    "pintor"
+  ],
+  "tinta": [
+    "pintor"
+  ],
+  "muro": [
+    "pintor"
+  ],
+  "massa corrida": [
+    "pintor"
+  ],
+  "serralheiro": [
+    "serralheiro"
+  ],
+  "servente de pedreiro": [
+    "servente-de-pedreiro"
+  ],
+  "servente": [
+    "servente-de-pedreiro"
+  ],
+  "soldador": [
+    "soldador"
+  ],
+  "técnico em energia solar": [
+    "tecnico-em-energia-solar"
+  ],
+  "técnico": [
+    "tecnico-em-energia-solar",
+    "tecnico-em-refrigeracao",
+    "tecnico-em-antenas",
+    "tecnico-em-informatica"
+  ],
+  "solar": [
+    "tecnico-em-energia-solar"
+  ],
+  "vidraceiro": [
+    "vidraceiro"
+  ],
+  "câmara fria": [
+    "camara-fria",
+    "tecnico-em-refrigeracao"
+  ],
+  "climatização e refrigeração": [
+    "camara-fria",
+    "conserto-de-freezer",
+    "conserto-de-geladeira",
+    "higienizacao-de-ar-condicionado",
+    "instalacao-de-ar-condicionado",
+    "manutencao-de-ar-condicionado",
+    "tecnico-em-refrigeracao"
+  ],
+  "câmara": [
+    "camara-fria"
+  ],
+  "fria": [
+    "camara-fria"
+  ],
+  "conserto de freezer": [
+    "conserto-de-freezer"
+  ],
+  "conserto": [
+    "conserto-de-freezer",
+    "conserto-de-geladeira",
+    "conserto-de-eletrodomesticos"
+  ],
+  "freezer": [
+    "conserto-de-freezer",
+    "tecnico-em-refrigeracao"
+  ],
+  "conserto de geladeira": [
+    "conserto-de-geladeira"
+  ],
+  "geladeira": [
+    "conserto-de-geladeira",
+    "tecnico-em-refrigeracao"
+  ],
+  "higienização de ar-condicionado": [
+    "higienizacao-de-ar-condicionado"
+  ],
+  "higienização": [
+    "higienizacao-de-ar-condicionado"
+  ],
+  "condicionado": [
+    "higienizacao-de-ar-condicionado",
+    "instalacao-de-ar-condicionado",
+    "manutencao-de-ar-condicionado"
+  ],
+  "instalação de ar-condicionado": [
+    "instalacao-de-ar-condicionado"
+  ],
+  "instalação": [
+    "instalacao-de-ar-condicionado",
+    "instalacao-de-alarmes",
+    "instalacao-de-cameras",
+    "instalacao-de-portao-eletronico"
+  ],
+  "manutenção de ar-condicionado": [
+    "manutencao-de-ar-condicionado"
+  ],
+  "manutenção": [
+    "manutencao-de-ar-condicionado",
+    "manutencao-de-celulares",
+    "manutencao-de-maquinas-industriais",
+    "manutencao-de-notebooks"
+  ],
+  "técnico em refrigeração": [
+    "tecnico-em-refrigeracao"
+  ],
+  "refrigeração": [
+    "tecnico-em-refrigeracao"
+  ],
+  "não gela": [
+    "tecnico-em-refrigeracao"
+  ],
+  "conserto de eletrodomésticos": [
+    "conserto-de-eletrodomesticos"
+  ],
+  "manutenção e assistência técnica": [
+    "conserto-de-eletrodomesticos",
+    "instalacao-de-alarmes",
+    "instalacao-de-cameras",
+    "instalacao-de-portao-eletronico",
+    "manutencao-de-celulares",
+    "manutencao-de-maquinas-industriais",
+    "manutencao-de-notebooks",
+    "tecnico-em-antenas",
+    "tecnico-em-informatica"
+  ],
+  "eletrodomésticos": [
+    "conserto-de-eletrodomesticos"
+  ],
+  "instalação de alarmes": [
+    "instalacao-de-alarmes"
+  ],
+  "alarmes": [
+    "instalacao-de-alarmes"
+  ],
+  "instalação de câmeras": [
+    "instalacao-de-cameras"
+  ],
+  "câmeras": [
+    "instalacao-de-cameras"
+  ],
+  "instalação de portão eletrônico": [
+    "instalacao-de-portao-eletronico"
+  ],
+  "portão": [
+    "instalacao-de-portao-eletronico"
+  ],
+  "eletrônico": [
+    "instalacao-de-portao-eletronico"
+  ],
+  "manutenção de celulares": [
+    "manutencao-de-celulares"
+  ],
+  "celulares": [
+    "manutencao-de-celulares"
+  ],
+  "manutenção de máquinas industriais": [
+    "manutencao-de-maquinas-industriais"
+  ],
+  "máquinas": [
+    "manutencao-de-maquinas-industriais"
+  ],
+  "industriais": [
+    "manutencao-de-maquinas-industriais"
+  ],
+  "manutenção de notebooks": [
+    "manutencao-de-notebooks"
+  ],
+  "notebooks": [
+    "manutencao-de-notebooks"
+  ],
+  "técnico em antenas": [
+    "tecnico-em-antenas"
+  ],
+  "antenas": [
+    "tecnico-em-antenas"
+  ],
+  "técnico em informática": [
+    "tecnico-em-informatica"
+  ],
+  "informática": [
+    "tecnico-em-informatica",
+    "instrutor-de-informatica"
+  ],
+  "auto elétrica": [
+    "auto-eletrica"
+  ],
+  "automotivo": [
+    "auto-eletrica",
+    "borracharia",
+    "chaveiro-automotivo",
+    "eletricista-automotivo",
+    "funileiro",
+    "guincho",
+    "lava-jato",
+    "martelinho-de-ouro",
+    "mecanico",
+    "pintor-automotivo"
+  ],
+  "auto": [
+    "auto-eletrica"
+  ],
+  "borracharia": [
+    "borracharia"
+  ],
+  "chaveiro automotivo": [
+    "chaveiro-automotivo"
+  ],
+  "chaveiro": [
+    "chaveiro-automotivo",
+    "chaveiro"
+  ],
+  "eletricista automotivo": [
+    "eletricista-automotivo"
+  ],
+  "funileiro": [
+    "funileiro"
+  ],
+  "guincho": [
+    "guincho"
+  ],
+  "lava-jato": [
+    "lava-jato"
+  ],
+  "lava": [
+    "lava-jato"
+  ],
+  "jato": [
+    "lava-jato"
+  ],
+  "martelinho de ouro": [
+    "martelinho-de-ouro"
+  ],
+  "martelinho": [
+    "martelinho-de-ouro"
+  ],
+  "ouro": [
+    "martelinho-de-ouro"
+  ],
+  "mecânico": [
+    "mecanico"
+  ],
+  "carro": [
+    "mecanico"
+  ],
+  "motor": [
+    "mecanico"
+  ],
+  "oficina": [
+    "mecanico"
+  ],
+  "reparo automotivo": [
+    "mecanico"
+  ],
+  "pane": [
+    "mecanico"
+  ],
+  "pintor automotivo": [
+    "pintor-automotivo"
+  ],
+  "controle de pragas": [
+    "controle-de-pragas"
+  ],
+  "limpeza e conservação": [
+    "controle-de-pragas",
+    "dedetizacao",
+    "diarista",
+    "faxineira",
+    "jardinagem",
+    "limpeza-de-caixas-d-agua",
+    "limpeza-de-estofados",
+    "limpeza-de-piscinas",
+    "limpeza-pos-obra",
+    "paisagista"
+  ],
+  "controle": [
+    "controle-de-pragas"
+  ],
+  "pragas": [
+    "controle-de-pragas"
+  ],
+  "dedetização": [
+    "dedetizacao"
+  ],
+  "diarista": [
+    "diarista"
+  ],
+  "faxina": [
+    "diarista"
+  ],
+  "limpeza": [
+    "diarista",
+    "limpeza-de-caixas-d-agua",
+    "limpeza-de-estofados",
+    "limpeza-de-piscinas",
+    "limpeza-pos-obra"
+  ],
+  "casa": [
+    "diarista"
+  ],
+  "apartamento": [
+    "diarista"
+  ],
+  "diária": [
+    "diarista"
+  ],
+  "faxineira": [
+    "faxineira"
+  ],
+  "jardinagem": [
+    "jardinagem"
+  ],
+  "limpeza de caixas d'água": [
+    "limpeza-de-caixas-d-agua"
+  ],
+  "caixas": [
+    "limpeza-de-caixas-d-agua"
+  ],
+  "limpeza de estofados": [
+    "limpeza-de-estofados"
+  ],
+  "estofados": [
+    "limpeza-de-estofados"
+  ],
+  "limpeza de piscinas": [
+    "limpeza-de-piscinas"
+  ],
+  "piscinas": [
+    "limpeza-de-piscinas"
+  ],
+  "limpeza pós-obra": [
+    "limpeza-pos-obra"
+  ],
+  "paisagista": [
+    "paisagista"
+  ],
+  "barbeiro": [
+    "barbeiro"
+  ],
+  "beleza e saúde": [
+    "barbeiro",
+    "cabeleireiro",
+    "esteticista",
+    "fisioterapeuta",
+    "fonoaudiologo",
+    "manicure",
+    "maquiador",
+    "massoterapeuta",
+    "nutricionista",
+    "pedicure",
+    "personal-trainer",
+    "psicologo"
+  ],
+  "cabeleireiro": [
+    "cabeleireiro"
+  ],
+  "esteticista": [
+    "esteticista"
+  ],
+  "fisioterapeuta": [
+    "fisioterapeuta"
+  ],
+  "fonoaudiólogo": [
+    "fonoaudiologo"
+  ],
+  "manicure": [
+    "manicure"
+  ],
+  "maquiador": [
+    "maquiador"
+  ],
+  "massoterapeuta": [
+    "massoterapeuta"
+  ],
+  "nutricionista": [
+    "nutricionista"
+  ],
+  "pedicure": [
+    "pedicure"
+  ],
+  "personal trainer": [
+    "personal-trainer"
+  ],
+  "personal": [
+    "personal-trainer"
+  ],
+  "trainer": [
+    "personal-trainer"
+  ],
+  "psicólogo": [
+    "psicologo"
+  ],
+  "frete": [
+    "frete"
+  ],
+  "transporte": [
+    "frete",
+    "motoboy",
+    "motorista-particular",
+    "mudancas",
+    "transporte-de-cargas",
+    "transporte-escolar",
+    "transporte-executivo"
+  ],
+  "motoboy": [
+    "motoboy"
+  ],
+  "motorista particular": [
+    "motorista-particular"
+  ],
+  "motorista": [
+    "motorista-particular"
+  ],
+  "particular": [
+    "motorista-particular",
+    "professor-particular"
+  ],
+  "mudanças": [
+    "mudancas"
+  ],
+  "transporte de cargas": [
+    "transporte-de-cargas"
+  ],
+  "cargas": [
+    "transporte-de-cargas"
+  ],
+  "transporte escolar": [
+    "transporte-escolar"
+  ],
+  "escolar": [
+    "transporte-escolar",
+    "reforco-escolar"
+  ],
+  "transporte executivo": [
+    "transporte-executivo"
+  ],
+  "executivo": [
+    "transporte-executivo"
+  ],
+  "consultor de licitações": [
+    "consultor-de-licitacoes"
+  ],
+  "serviços financeiros e comerciais": [
+    "consultor-de-licitacoes",
+    "consultor-empresarial",
+    "consultor-financeiro",
+    "contador",
+    "correspondente-bancario",
+    "corretor-de-imoveis",
+    "corretor-de-seguros",
+    "representante-comercial",
+    "vendedor-de-consorcios"
+  ],
+  "consultor": [
+    "consultor-de-licitacoes",
+    "consultor-empresarial",
+    "consultor-financeiro"
+  ],
+  "licitações": [
+    "consultor-de-licitacoes"
+  ],
+  "consultor empresarial": [
+    "consultor-empresarial"
+  ],
+  "empresarial": [
+    "consultor-empresarial"
+  ],
+  "consultor financeiro": [
+    "consultor-financeiro"
+  ],
+  "financeiro": [
+    "consultor-financeiro"
+  ],
+  "contador": [
+    "contador"
+  ],
+  "correspondente bancário": [
+    "correspondente-bancario"
+  ],
+  "correspondente": [
+    "correspondente-bancario"
+  ],
+  "bancário": [
+    "correspondente-bancario"
+  ],
+  "corretor de imóveis": [
+    "corretor-de-imoveis"
+  ],
+  "corretor": [
+    "corretor-de-imoveis",
+    "corretor-de-seguros"
+  ],
+  "imóveis": [
+    "corretor-de-imoveis"
+  ],
+  "corretor de seguros": [
+    "corretor-de-seguros"
+  ],
+  "seguros": [
+    "corretor-de-seguros"
+  ],
+  "representante comercial": [
+    "representante-comercial"
+  ],
+  "representante": [
+    "representante-comercial"
+  ],
+  "comercial": [
+    "representante-comercial"
+  ],
+  "vendedor de consórcios": [
+    "vendedor-de-consorcios"
+  ],
+  "vendedor": [
+    "vendedor-de-consorcios"
+  ],
+  "consórcios": [
+    "vendedor-de-consorcios"
+  ],
+  "copywriter": [
+    "copywriter"
+  ],
+  "marketing e tecnologia": [
+    "copywriter",
+    "desenvolvedor-de-sites",
+    "designer-grafico",
+    "editor-de-videos",
+    "fotografo",
+    "gestor-de-trafego",
+    "programador",
+    "redator",
+    "social-media",
+    "videomaker"
+  ],
+  "desenvolvedor de sites": [
+    "desenvolvedor-de-sites"
+  ],
+  "desenvolvedor": [
+    "desenvolvedor-de-sites"
+  ],
+  "sites": [
+    "desenvolvedor-de-sites"
+  ],
+  "site": [
+    "desenvolvedor-de-sites"
+  ],
+  "sistema": [
+    "desenvolvedor-de-sites"
+  ],
+  "página": [
+    "desenvolvedor-de-sites"
+  ],
+  "loja virtual": [
+    "desenvolvedor-de-sites"
+  ],
+  "web": [
+    "desenvolvedor-de-sites"
+  ],
+  "designer gráfico": [
+    "designer-grafico"
+  ],
+  "designer": [
+    "designer-grafico"
+  ],
+  "gráfico": [
+    "designer-grafico"
+  ],
+  "logo": [
+    "designer-grafico"
+  ],
+  "arte": [
+    "designer-grafico"
+  ],
+  "identidade visual": [
+    "designer-grafico"
+  ],
+  "design": [
+    "designer-grafico"
+  ],
+  "social media": [
+    "designer-grafico",
+    "social-media"
+  ],
+  "editor de vídeos": [
+    "editor-de-videos"
+  ],
+  "editor": [
+    "editor-de-videos"
+  ],
+  "vídeos": [
+    "editor-de-videos"
+  ],
+  "fotógrafo": [
+    "fotografo",
+    "fotografo-de-eventos"
+  ],
+  "gestor de tráfego": [
+    "gestor-de-trafego"
+  ],
+  "gestor": [
+    "gestor-de-trafego"
+  ],
+  "tráfego": [
+    "gestor-de-trafego"
+  ],
+  "programador": [
+    "programador"
+  ],
+  "redator": [
+    "redator"
+  ],
+  "social": [
+    "social-media"
+  ],
+  "media": [
+    "social-media"
+  ],
+  "videomaker": [
+    "videomaker"
+  ],
+  "banda": [
+    "banda"
+  ],
+  "eventos": [
+    "banda",
+    "bartender",
+    "buffet",
+    "cerimonialista",
+    "decorador",
+    "dj",
+    "filmagem-de-eventos",
+    "fotografo-de-eventos",
+    "garcom"
+  ],
+  "bartender": [
+    "bartender"
+  ],
+  "buffet": [
+    "buffet"
+  ],
+  "cerimonialista": [
+    "cerimonialista"
+  ],
+  "decorador": [
+    "decorador"
+  ],
+  "dj": [
+    "dj"
+  ],
+  "filmagem de eventos": [
+    "filmagem-de-eventos"
+  ],
+  "filmagem": [
+    "filmagem-de-eventos"
+  ],
+  "fotógrafo de eventos": [
+    "fotografo-de-eventos"
+  ],
+  "garçom": [
+    "garcom"
+  ],
+  "adestrador de cães": [
+    "adestrador-de-caes"
+  ],
+  "serviços domésticos": [
+    "adestrador-de-caes",
+    "baba",
+    "cozinheira",
+    "cuidador-de-idosos",
+    "lavadeira",
+    "passadeira",
+    "passeador-de-caes",
+    "pet-sitter"
+  ],
+  "adestrador": [
+    "adestrador-de-caes"
+  ],
+  "cães": [
+    "adestrador-de-caes",
+    "passeador-de-caes"
+  ],
+  "babá": [
+    "baba"
+  ],
+  "criança": [
+    "baba"
+  ],
+  "cuidadora": [
+    "baba"
+  ],
+  "filho": [
+    "baba"
+  ],
+  "bebê": [
+    "baba"
+  ],
+  "cozinheira": [
+    "cozinheira"
+  ],
+  "cuidador de idosos": [
+    "cuidador-de-idosos"
+  ],
+  "cuidador": [
+    "cuidador-de-idosos"
+  ],
+  "idosos": [
+    "cuidador-de-idosos"
+  ],
+  "idoso": [
+    "cuidador-de-idosos"
+  ],
+  "acompanhante": [
+    "cuidador-de-idosos"
+  ],
+  "cuidados": [
+    "cuidador-de-idosos"
+  ],
+  "enfermagem domiciliar": [
+    "cuidador-de-idosos"
+  ],
+  "lavadeira": [
+    "lavadeira"
+  ],
+  "passadeira": [
+    "passadeira"
+  ],
+  "passeador de cães": [
+    "passeador-de-caes"
+  ],
+  "passeador": [
+    "passeador-de-caes"
+  ],
+  "pet sitter": [
+    "pet-sitter"
+  ],
+  "sitter": [
+    "pet-sitter"
+  ],
+  "instrutor de informática": [
+    "instrutor-de-informatica"
+  ],
+  "educação": [
+    "instrutor-de-informatica",
+    "instrutor-de-musica",
+    "professor-de-idiomas",
+    "professor-particular",
+    "reforco-escolar"
+  ],
+  "instrutor": [
+    "instrutor-de-informatica",
+    "instrutor-de-musica"
+  ],
+  "instrutor de música": [
+    "instrutor-de-musica"
+  ],
+  "música": [
+    "instrutor-de-musica"
+  ],
+  "professor de idiomas": [
+    "professor-de-idiomas"
+  ],
+  "professor": [
+    "professor-de-idiomas",
+    "professor-particular"
+  ],
+  "idiomas": [
+    "professor-de-idiomas"
+  ],
+  "professor particular": [
+    "professor-particular"
+  ],
+  "aula": [
+    "professor-particular"
+  ],
+  "reforço": [
+    "professor-particular",
+    "reforco-escolar"
+  ],
+  "estudo": [
+    "professor-particular"
+  ],
+  "ensino": [
+    "professor-particular"
+  ],
+  "reforço escolar": [
+    "reforco-escolar"
+  ],
+  "advogado": [
+    "advogado"
+  ],
+  "jurídico e documentação": [
+    "advogado",
+    "despachante",
+    "tradutor",
+    "interprete",
+    "perito-judicial"
+  ],
+  "direito": [
+    "advogado"
+  ],
+  "processo": [
+    "advogado"
+  ],
+  "justiça": [
+    "advogado"
+  ],
+  "consulta jurídica": [
+    "advogado"
+  ],
+  "despachante": [
+    "despachante"
+  ],
+  "tradutor": [
+    "tradutor"
+  ],
+  "intérprete": [
+    "interprete"
+  ],
+  "perito judicial": [
+    "perito-judicial"
+  ],
+  "perito": [
+    "perito-judicial"
+  ],
+  "judicial": [
+    "perito-judicial"
+  ],
+  "agrimensor": [
+    "agrimensor"
+  ],
+  "outros serviços": [
+    "agrimensor",
+    "borracheiro",
+    "chaveiro",
+    "costureira",
+    "instalador-de-moveis-planejados",
+    "instalador-de-peliculas",
+    "instalador-de-toldos",
+    "lavador-de-placas-solares",
+    "montador-de-moveis",
+    "operador-de-drone",
+    "sapateiro",
+    "tapeceiro",
+    "topografo"
+  ],
+  "borracheiro": [
+    "borracheiro"
+  ],
+  "pneu": [
+    "borracheiro"
+  ],
+  "furo": [
+    "borracheiro"
+  ],
+  "calibragem": [
+    "borracheiro"
+  ],
+  "troca de pneu": [
+    "borracheiro"
+  ],
+  "chave": [
+    "chaveiro"
+  ],
+  "fechadura": [
+    "chaveiro"
+  ],
+  "porta trancada": [
+    "chaveiro"
+  ],
+  "cópia de chave": [
+    "chaveiro"
+  ],
+  "urgência": [
+    "chaveiro"
+  ],
+  "costureira": [
+    "costureira"
+  ],
+  "instalador de móveis planejados": [
+    "instalador-de-moveis-planejados"
+  ],
+  "móveis": [
+    "instalador-de-moveis-planejados",
+    "montador-de-moveis"
+  ],
+  "planejados": [
+    "instalador-de-moveis-planejados"
+  ],
+  "instalador de películas": [
+    "instalador-de-peliculas"
+  ],
+  "películas": [
+    "instalador-de-peliculas"
+  ],
+  "instalador de toldos": [
+    "instalador-de-toldos"
+  ],
+  "toldos": [
+    "instalador-de-toldos"
+  ],
+  "lavador de placas solares": [
+    "lavador-de-placas-solares"
+  ],
+  "lavador": [
+    "lavador-de-placas-solares"
+  ],
+  "placas": [
+    "lavador-de-placas-solares"
+  ],
+  "solares": [
+    "lavador-de-placas-solares"
+  ],
+  "montador de móveis": [
+    "montador-de-moveis"
+  ],
+  "montador": [
+    "montador-de-moveis"
+  ],
+  "montagem": [
+    "montador-de-moveis"
+  ],
+  "guarda-roupa": [
+    "montador-de-moveis"
+  ],
+  "armário": [
+    "montador-de-moveis"
+  ],
+  "estante": [
+    "montador-de-moveis"
+  ],
+  "móvel": [
+    "montador-de-moveis"
+  ],
+  "operador de drone": [
+    "operador-de-drone"
+  ],
+  "operador": [
+    "operador-de-drone"
+  ],
+  "drone": [
+    "operador-de-drone"
+  ],
+  "sapateiro": [
+    "sapateiro"
+  ],
+  "tapeceiro": [
+    "tapeceiro"
+  ],
+  "topógrafo": [
+    "topografo"
+  ]
+}
